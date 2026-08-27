@@ -81,7 +81,7 @@ references/style_profile.md 初版，并补全 references/corpus_index.md。
 
 ## 与 obsidian-codex-legal-research-agent 的配合
 
-本系统可作为独立风格后端，被 obsidian-codex-legal-research-agent（Obsidian 法学研究写作代理）通过 `style_system_path` 配置调用，为其论文起草提供风格约束。两个仓库可独立使用。
+本系统可作为独立风格后端，被 [obsidian-codex-legal-research-agent](https://github.com/Chaney-thu-law/obsidian-codex-legal-research-agent)（Obsidian 法学研究写作代理）通过 `style_system_path` 配置调用，为其论文起草提供风格约束。两个仓库可独立使用。
 
 ## 使用边界
 
