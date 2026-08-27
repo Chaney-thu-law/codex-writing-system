@@ -1,0 +1,13 @@
+# 私人语料：含作者/合著者个人信息与未发表稿件，绝不入库
+references/corpus/**/*.docx
+references/corpus/**/*.doc
+references/corpus/**/*.pdf
+references/extracted/
+
+# 学习样本（各使用者自己的修改对照，不入库）
+references/revision_pairs/*/
+references/revision_pairs/inline/
+
+# 系统文件
+.DS_Store
+*.swp
